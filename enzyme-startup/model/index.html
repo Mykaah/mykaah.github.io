@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>What would a Nigerian enzyme company cost?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141212);--ink:light-dark(#1b1614,#f1eeec);--soft:light-dark(#645953,#b2a8a2);--rule:light-dark(#dcd5d1,#3d3734);--panel:light-dark(#f4efec,#231f1d);--own:light-dark(#a8442a,#e07a5a);--sh:light-dark(#1f6f63,#49a292)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.panel{background:var(--panel)}
+h1{font-size:clamp(36px,6.6vw,76px);line-height:1.02;font-weight:700;margin:0 0 18px;max-width:14em;text-wrap:balance}
+h2{font-size:clamp(23px,3vw,30px);line-height:1.15;margin:0 0 10px;font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:22px 0 6px}
+p{max-width:68ch;margin:0 0 14px}.lede{font-size:clamp(18px,2.1vw,22px);line-height:1.45;max-width:46em}
+.t{display:inline-block;font-size:13px;font-weight:600;line-height:1.3;padding:2px 8px;margin-right:4px;border:1px solid var(--ink);white-space:nowrap}
+.t.asm{border-style:dashed}.t.calc{background:var(--rule);border-color:var(--rule)}.t.view{background:var(--ink);color:var(--bg)}
+.hd{margin:26px 0 10px!important}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin:0;border-top:2px solid var(--ink);padding-top:14px}
+.facts dt{font-size:clamp(22px,2.7vw,32px);font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.facts dd{margin:6px 0 0;font-size:14px;color:var(--soft)}
+.concl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 48px}.concl p{font-size:18px;line-height:1.5}
+.kinds{max-width:none;line-height:2.1;margin-top:14px}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.soft{color:var(--soft);font-size:14px}
+.draft{border:1px solid var(--rule);padding:10px 14px;font-size:14px;margin:0 0 24px;max-width:none}
+.tool{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:36px;margin-top:26px}
+@media(max-width:820px){.tool{grid-template-columns:minmax(0,1fr)}}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:2px solid var(--ink);padding-top:12px}
+.nums b{display:block;font-size:clamp(24px,3.6vw,40px);line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}
+.nums span{font-size:14px;color:var(--soft)}
+.ctl label{display:flex;justify-content:space-between;gap:10px;font-weight:500;font-size:15px}
+.ctl output{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+input[type=range]{width:100%;height:34px;margin:0 0 6px;accent-color:var(--ink)}
+select,button{font:inherit;min-height:44px;width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--soft);padding:6px 10px;margin:4px 0 12px}
+button{cursor:pointer;font-weight:600}
+:focus-visible{outline:3px solid var(--own);outline-offset:2px}
+svg{display:block;width:100%}svg text{fill:var(--soft);font:13px "Libre Franklin",Arial,sans-serif}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--rule)}th:first-child,td:first-child{text-align:left}
+th{font-size:14px;font-weight:600}
+td.neg{color:var(--own);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:14px 0 4px}
+.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.bar{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:4px 14px;align-items:center;margin:8px 0}
+.bar>span{font-size:15px}
+.bar>div{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px;align-items:center;min-height:22px}
+.bar u{display:block;height:20px;border-radius:0 3px 3px 0;flex:none}
+.bar b{font-variant-numeric:tabular-nums;font-size:15px}
+.bar.tot{border-top:1px solid var(--rule);padding-top:8px;margin-top:10px;font-weight:700}
+.bar .div{position:relative}
+.bar .div u.l{margin-left:auto;border-radius:3px 0 0 3px}
+.bar .div{display:grid;grid-template-columns:1fr 1fr auto;align-items:center}
+.bar .div u.l{justify-self:end}.bar .div u.r{justify-self:start}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr)}.bar>span{font-size:14px}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 40px}
+.verdict{font-size:19px;font-weight:700;border-top:2px solid var(--ink);padding-top:12px;margin-top:18px}
+a{color:inherit}li{margin:0 0 7px;max-width:80ch}ul{padding-left:20px}
+ol.stages{padding-left:0;list-style:none;counter-reset:s}
+ol.stages li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:14px;border-top:1px solid var(--rule);padding:14px 0;max-width:none}
+ol.stages li::before{content:counter(s);font-size:28px;font-weight:700;line-height:1;color:var(--own)}
+ol.stages b{display:block}ol.stages .gate{color:var(--soft);font-size:14px;display:block;margin-top:4px}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=IBM+Plex+Mono:wght@500&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"><style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:0 2px;padding:4px 10px;font-size:14px}
+.top a,.top span{padding:9px 7px;border-radius:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62vw}.top a{color:inherit;text-decoration:none}.top a:hover{background:var(--hov)}.top i{color:var(--ops);font-style:normal;font-weight:700}.top .r{margin-left:auto;font-weight:400;min-height:41px;display:flex;align-items:center}
+.top a+i+a+i+span,.top a+i+span{color:var(--soft)}
+@media(max-width:600px){.top span~.r{display:none}}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid currentColor;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;color:var(--ink);background:none}.btn:hover{background:var(--hov,var(--rule))}.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}.btn.main:hover{background:var(--soft)}
+.foot{border-top:1px solid var(--rule);padding:26px 24px 34px;margin-top:40px;font:16px/1.5 "Nunito Sans",Arial,sans-serif}.foot>div{max-width:852px;margin:auto;display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-between;align-items:center}.foot p{margin:0;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;color:var(--soft)}.foot p:first-child{display:block}.foot b{display:block;color:var(--ink)}.foot a:not(.btn){color:var(--ink)}
+
+body.lay{--ops:light-dark(#c05a1c,#e08a4d);--hov:light-dark(#efeeea,#2c2b2a);font-family:"Nunito Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.lay h1,.lay h2{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:600}.lay h1{font-size:clamp(42px,7.4vw,66px);line-height:1}.lay h2{font-size:clamp(30px,4.6vw,38px);line-height:1.08}
+.lay .nums b{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:600}.lay svg text{font-family:"Nunito Sans",Arial,sans-serif}.lay button,.lay select{border-radius:8px}
+.lay{--rule:light-dark(#d5dadb,#3a3f3f)}.lay p.draft{border-radius:10px}
+.lay .tag,.lay .dev b,.lay .group>p,.lay article svg text{font-family:"IBM Plex Mono",Consolas,monospace}.lay .tag,.lay .group>p{font-size:14px}.lay .dev b{font-size:13px;min-width:70px}.lay article svg text{font-size:12px}
+.lay .cell:not(.bad){background:color-mix(in srgb,var(--mark) 38%,var(--bg))}.lay .p1{background:var(--pen)!important;color:var(--onpen)!important}
+.lay .facts,.lay .concl,.lay .hd{display:none}
+.lay .t{border:0;border-radius:20px;font-weight:700;padding:3px 9px;margin-right:6px}.lay .t.rep{background:light-dark(#ebeae6,#3a3936)}.lay .t.asm{background:light-dark(#fde6d6,#54301a)}.lay .t.calc{background:light-dark(#efe7f6,#352842)}.lay .t.view{background:light-dark(#00796a,#3bb09f);color:var(--bg)}
+.lay .verdict{max-width:none}
+.lay.p-enzmodel .t.view{background:var(--own)}.lay.p-enzmodel td:first-child{white-space:nowrap}
+</style></head><body class="lay p-enzmodel"><nav class="top" aria-label="Pages"><a href="/">Home</a><i>/</i><a href="/enzyme-startup/">Enzyme startup</a><i>/</i><span aria-current="page">Live model</span><b class="r"><a href="https://www.linkedin.com/in/chinwe-gbeke-kalagbor">LinkedIn</a><i>/</i><a href="https://github.com/Mykaah">GitHub</a></b></nav>
+<section class="band"><div class="in">
+<p class="draft">Working draft, 31 December 2026. Some inputs are placeholders until I settle them. This is an analysis exercise, not investment advice.</p>
+<h1>Test the enzyme costing yourself</h1>
+<p class="lede">My degree work was on bacteria that digest raw starch. Years later I costed the company somebody would have to build to sell that enzyme, and found I would not fund the factory.</p>
+<h3 class="hd"><span class="t rep">Reported</span></h3>
+<dl class="facts"><div><dt>$22.0m</dt><dd>every enzyme Nigeria imported in 2025, of every kind</dd></div>
+<div><dt>$4.43</dt><dd>a kilo, landed from China</dd></div>
+<div><dt>14,012 U/mL</dt><dd>best published titre for a raw-starch amylase</dd></div>
+<div><dt>&lt;20</dt><dd>Nigerian textile mills still operating</dd></div></dl>
+<div class="concl"><div><h3 class="hd"><span class="t calc">I worked it out</span></h3>
+<p>Skipping the cooking step saves about $39 of diesel-fired heat a tonne of cassava flour and needs 4.25 kg more enzyme, so the enzyme can cost at most $9.12 a kilo. A plant small enough for a first-time founder to fund makes it for $15.38.</p></div>
+<div><h3 class="hd"><span class="t view">My view</span></h3>
+<p>Do not build the fermenter. Sell the dosing and the yield it buys, on imported concentrate, to plants that raise steam with diesel. The whole prize in the sector today is $2.9m a year.</p></div></div>
+<p class="soft kinds">Labels used on this page: <span class="t rep">Reported</span> comes from a filing, a trade database or the press. <span class="t asm">My assumption</span> is a number I chose. <span class="t calc">I worked it out</span> comes from the model. <span class="t view">My view</span> is a judgment.</p>
+</div></section>
+
+<section class="band panel"><div class="in"><h2>The live model</h2>
+<p><span class="t asm">My assumption</span> Every control starts at my base case. The question each time is whether the fuel a plant stops buying covers the extra enzyme it starts buying.</p>
+<div class="tool"><div>
+<div class="nums"><div><b id="nCeil"></b><span>the most the extra enzyme can cost, a kilo</span></div>
+<div><b id="nSaved"></b><span>fuel saved, a tonne of flour</span></div>
+<div><b id="nPool"></b><span>the whole annual prize in the sector</span></div></div>
+<p class="verdict" id="verdict" aria-live="polite"></p><p class="soft" id="verdict2" style="margin-top:-6px" aria-live="polite"></p>
+<h3>Against what it would cost to supply</h3>
+<div id="bars"></div>
+<p class="soft">Dollars a kilo of enzyme product.</p>
+<h3>Where the money goes, per tonne of flour</h3>
+<div id="flow"></div>
+<p class="soft">Dollars a tonne of cassava flour. A tonne makes 3,704 litres of mash and 519 litres of ethanol.</p>
+</div><div class="ctl">
+<label for="fuel">How the plant raises heat</label>
+<select id="fuel"><option value="gas">Pipeline gas</option><option value="diesel" selected>Diesel (base)</option><option value="grid">Grid, Band A</option></select>
+<label for="rec">Cooking heat it already recovers<output id="oRec"></output></label><input type="range" id="rec" min="0" max="80" step="5" value="0">
+<label for="diesel">Diesel<output id="oDiesel"></output></label><input type="range" id="diesel" min="900" max="1800" step="1" value="1393">
+<label for="etp">Ethanol, ex-works<output id="oEtp"></output></label><input type="range" id="etp" min="55" max="105" step="1" value="80">
+<label for="gap">Fermentation the no-cook route gives up<output id="oGap"></output></label><input type="range" id="gap" min="0" max="80" step="1" value="0">
+<label for="conv">Enzyme a cooked plant uses<output id="oConv"></output></label><input type="range" id="conv" min="80" max="200" step="5" value="130">
+<label for="fx">Naira</label>
+<select id="fx"><option value="1390.90" selected>&#8358;1,390.90, the official window</option><option value="1500">&#8358;1,500, the parallel market</option><option value="1800">&#8358;1,800, weaker still</option></select>
+<p class="soft" style="margin:0 0 10px">The fourth control is the one that decides this. My sources do not settle it, so it starts at zero.</p>
+<button id="reset" type="button">Back to base case</button>
+</div></div></div></section>
+
+<section class="band"><div class="in"><h2>The claim that does not survive the trade data</h2>
+<p><span class="t rep">Reported</span> Nigerian enzyme advocacy says the country spends $3.0 to $3.6bn a year importing industrial enzymes. The figure has been repeated since at least December 2021, when a professor used it at a Federal Institute of Industrial Research Oshodi seminar, and it reappears in pitch decks and policy papers that cite each other.</p>
+<div class="scroll"><table class=""><thead><tr><th>Year</th><th>All enzyme imports</th><th>Tonnes</th><th>Average price a kilo</th></tr></thead><tbody><tr><td>2022</td><td>$22.42m</td><td>1,757</td><td>$12.76</td></tr><tr><td>2023</td><td>$18.13m</td><td>1,574</td><td>$11.52</td></tr><tr><td>2024</td><td>$14.44m</td><td>1,344</td><td>$10.75</td></tr><tr><td>2025</td><td>$21.98m</td><td>1,667</td><td>$13.18</td></tr></tbody></table></div>
+<p style="margin-top:14px"><span class="t calc">I worked it out</span> That is HS 350790, every enzyme of every kind: baking, feed, brewing, detergent, starch. Against the $22.0m of 2025 the claim is out by a factor of 164. Widening the code to the whole of HS 3507, rennet included, gives $22.78m and a factor of 158. All of Africa imported about $250m in 2024, a third of it South Africa alone.</p>
+<p><span class="t view">My view</span> A business plan sized against $3.6bn will build a plant for a market 160 times smaller than it thinks, and the real figure is a twenty minute check.</p></div></section>
+
+<section class="band panel"><div class="in"><h2>Making it here does not close</h2>
+<p><span class="t rep">Reported</span> The biology can be made to work. A published strain of <i>Bacillus subtilis</i> already makes 14,012 units a millilitre of a raw-starch amylase in a 3 litre fed-batch. What stops this is the arithmetic.</p>
+<div class="scroll"><table class=""><thead><tr><th>Plant</th><th>Output, tonnes a year</th><th>Capital</th><th>Cost a kilo</th><th>With a 30% return on the capital</th></tr></thead><tbody><tr><td>10 m&sup3;</td><td>132</td><td>$9.4m</td><td>$15.38</td><td>$36.79</td></tr><tr><td>20 m&sup3;</td><td>264</td><td>$14.3m</td><td>$11.88</td><td>$28.10</td></tr><tr><td>50 m&sup3;</td><td>660</td><td>$24.7m</td><td>$8.85</td><td>$20.09</td></tr></tbody></table></div>
+<p style="margin-top:14px"><span class="t calc">I worked it out</span> Medium, electricity and steam come to $1.68 a kilo at every size. Nothing about running the plant is expensive. Owning it is, and the smaller it is the worse that gets: the building and kit are 70% of the cost at 10 cubic metres.</p>
+<p>The only plant that gets under $9 a kilo costs $24.7m and must sell 660 tonnes a year, which is four fifths of what every ethanol plant in Nigeria would use if all of them switched, and 40% of all the enzyme of every kind the country imported in 2025.</p></div></section>
+
+<section class="band"><div class="in"><h2>The one number that decides it</h2>
+<p><span class="t asm">My assumption</span> The pilot I take the no-cook figures from reached 83.66% fermentation efficiency. A well-run cooked plant should manage about 90%. If that 6.3 point gap is real, a tonne of flour gives up 36 litres of ethanol worth about $29, which is more than the diesel saving leaves over, and the case fails even on diesel.</p>
+<p><span class="t calc">I worked it out</span> Read the other way it sets a specification. At the import price, a diesel-fired plant with no heat recovery can afford to lose 4.3 points of fermentation efficiency. Any more and the fuel saving is eaten.</p>
+<p><span class="t view">My view</span> I am not treating the 6.3 points as a finding. The pilot was not run beside a cooked control, so I am comparing two studies with different flour, different yeast and different people. It is the first thing I would measure, and I would measure it before spending money on anything else.</p></div></section>
+
+<section class="band panel"><div class="in"><h2>Four stages, each buying one answer</h2>
+<p><span class="t view">My view</span> Most enzyme pitches start at stage four. Stages one and two cost $470,000, about 2% of what the factory would. That is the best money in it.</p>
+<ol class="stages"><li><div><b>Bench</b><span class="soft">15 months &middot; $120k</span><p style="margin:6px 0 0">Dose and response on Nigerian cassava flour from two real processors, against a cooked control run beside it.</p><span class="gate">Go on only if: The yield gap is under 4 points</span></div></li><li><div><b>One real plant</b><span class="soft">12 months &middot; $350k</span><p style="margin:6px 0 0">Three trials at diesel-fired plants, metered fuel, metered yield, witnessed.</p><span class="gate">Go on only if: The fuel saved covers the extra enzyme at the landed import price, with room</span></div></li><li><div><b>Blend and sell</b><span class="soft">24 months &middot; $1.6m</span><p style="margin:6px 0 0">Blending and testing plant, working capital for imported concentrate, eight people.</p><span class="gate">Go on only if: Sales clear 276 tonnes a year</span></div></li><li><div><b>Ferment here</b><span class="soft">30 months &middot; $24.7m</span><p style="margin:6px 0 0">A 50 cubic metre plant.</p><span class="gate">Go on only if: Orders past 400 tonnes a year at a price above $8.85 a kilo</span></div></li></ol>
+<p style="margin-top:14px"><span class="t calc">I worked it out</span> That is $470,000 and 27 months before the first invoice, and $2.1m before the question of a factory arises. On imported concentrate at $8 a kilo, the blending business breaks even at 276 tonnes a year, which is 34% of the local market if every plant switched.</p></div></section>
+
+<section class="band"><div class="in"><div class="two">
+<div><h2>What this cannot tell you</h2><ul>
+<li>Whether cooking really ferments about 6 points better. Everything turns on it and I could not source a side-by-side trial.</li>
+<li>What a cooked Nigerian plant actually doses. I assumed 1.30 kg a tonne, though the answer barely moves with it.</li>
+<li>What a fermentation contractor would really quote. My $30m for a 100 cubic metre plant is an anchor set against a published $26m.</li>
+<li>Whether Nigeria substitutes its 300 to 350m litres of imported ethanol. The prize grows about fivefold if it does, and every pitch for this business is really a bet on that.</li>
+<li>Whether a Nigerian buyer would take a Nigerian supplier over Novonesis.</li></ul></div>
+<div><h2>The link I looked for and did not find</h2>
+<p><span class="t rep">Reported</span> Enzyme desizing is a real use for alpha-amylase and the obvious bridge from this to a textile business. Operational Nigerian mills have fallen from more than 180 to fewer than 20, cotton output is 13,000 to 20,000 tonnes, and imports meet about 90% of demand.</p>
+<p><span class="t view">My view</span> There is no market here to sell into, so I left it out. The starch plants are not much better: the 55 on the Lagos list could use about 820 tonnes of enzyme a year at full capacity and if they all made syrup, and about 123 tonnes at the 15% of capacity they are said to run. Most of them sell native starch, which needs no amylase at all.</p></div></div></div></section>
+
+<section class="band panel"><div class="in"><h2>Sources</h2>
+<p class="soft">Every page below was opened. Figures as at 31 December 2026.</p>
+<ul><li><a href="https://wits.worldbank.org/trade/comtrade/en/country/NGA/year/2025/tradeflow/Imports/partner/ALL/product/350790">Nigeria's enzyme imports, HS 350790 and HS 3507, 2022-2025</a>. WITS / UN Comtrade.</li><li><a href="https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2024/tradeflow/Imports/partner/WLD/product/350790">Enzyme imports by country, 2024</a>. WITS / UN Comtrade.</li><li><a href="https://guardian.ng/features/enzyme-production-for-agro-industrial-use-is-serious-business/">'Enzyme production for agro-industrial use is serious business', 2 December 2021</a>. The Guardian, Nigeria.</li><li><a href="https://globalresearchspace.com/space?star=W7225872196">No-cook high-gravity cassava ethanol, 1,000 litre pilot, 2026</a>. Nguyen and others, Biofuels, Bioproducts and Biorefining.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7962325">Enzyme matching for cassava ethanol</a>. Sakdaronnarong and others.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5735674">Raw-starch glucoamylase and the energy of liquefaction, 2016</a>. Xu and others, Biotechnology for Biofuels.</li><li><a href="https://biotechnologyforbiofuels.biomedcentral.com/articles/10.1186/s13068-021-01903-3/tables/5">Commercial raw-starch enzymes, activity table</a>. Biotechnology for Biofuels.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5875018">Techno-economic analysis of an industrial enzyme plant, 2018</a>. Ferreira, Azzoni and Freitas.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2962910">Economic analysis of amylases from babassu cake, 2010</a>. Castro and others.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9235159">Raw-starch alpha-amylase in Bacillus subtilis, 2022</a>. Zhang and others.</li><li><a href="https://nairametrics.com/2026/04/01/nmdpra-raises-gas-price-to-2-18-mmbtu-effective-april-2026/">Domestic gas base price, $2.68 a million Btu for commercial and industrial use, April 2026</a>. Nairametrics, citing NMDPRA.</li><li><a href="http://opaindex.com/electricity/">Band A tariff, N209.50 a kilowatt hour</a>. Opaindex, citing the NERC MYTO order.</li><li><a href="https://www.withinnigeria.com/2026/12/30/dollar-to-naira-today-december-30-2026-cbn-nfem-and-black-market-rates-as-naira-hits-three-week-high/">Naira, N1,390.90 on the official window, 29 December 2026</a>. WithinNigeria.</li><li><a href="https://dailyfuels.com/nigeria/">Diesel, N1,393 a litre, 31 December 2026</a>. DailyFuels. The site does not name its agency source.</li><li><a href="https://www.brandiconimage.com/2026/11/cassava-starch-imports-surge-13293.html">Cassava starch imports, processor capacity and utilisation, November 2026</a>. Financial Vanguard.</li><li><a href="https://allafrica.com/stories/202605010096.html">Ethanol demand of 400m litres and imports of 300-350m litres, May 2026</a>. NCIA report, via AllAfrica.</li><li><a href="https://guardian.ng/business-services/agro-care/canvasing-better-deal-for-nigerian-processors-in-cassava-export-markets/">Cassava export markets and starch prices, 2 May 2026</a>. The Guardian, Nigeria.</li><li><a href="https://allafrica.com/stories/202612150689.html">Operational textile mills down to fewer than 20, 14 December 2026</a>. Vanguard, via AllAfrica.</li><li><a href="https://dailytrust.com/180-textile-factories-shut-in-nigeria/">Cotton output and import share, 9 October 2026</a>. Daily Trust.</li><li><a href="https://www.world-grain.com/articles/23084-focus-on-nigeria">Wheat use of 6.8m tonnes, 2026-27</a>. World Grain.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5069817">Starch gelatinisation near 105 C and adsorption on cassava starch, 2017</a>. Baroroh and others.</li></ul>
+<p class="soft">No laboratory result on this page is mine. Every figure in the workbook behind it was rebuilt a second time in separate code and agrees to machine precision.</p>
+</div></section>
+<script>
+const P={"fx": 1390.9, "diesel": 1393.0, "bandA": 209.5, "gas": 2.68, "gasd": 1.7, "flour": 270.0, "vv": 0.14, "gau": 570.0, "dose": 2565.0, "amig": 1.05, "gel": 105.0, "t0": 30.0, "cp": 4.0, "boiler": 0.8, "conv": 1.3, "yldp": 0.8366, "yldc": 0.9, "etp": 0.8, "china": 4.4252, "imp_t": 1667.0, "loc": 75.0, "allL": 400.0};
+const $=id=>document.getElementById(id);
+const money=(v,d=0)=>(v<0?'-$':'$')+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const mash=1000/(P.flour/1000), litres=mash*P.vv, heat=mash*P.cp*(P.gel-P.t0)/1000;
+const nocook=P.dose/P.gau+P.amig;
+function state(){return{fuel:$('fuel').value,rec:+$('rec').value/100,diesel:+$('diesel').value,
+  etp:+$('etp').value/100,gap:+$('gap').value/10,conv:+$('conv').value/100,fx:+$('fx').value};}
+function model(s){
+ const pd=s.diesel/s.fx/35.9*1000, pg=(P.gas+P.gasd)/1.05506, pe=P.bandA/s.fx/3.6*1000;
+ const price={gas:pg,diesel:pd,grid:pe}[s.fuel];
+ const thermal=heat*(1-s.rec), fuelMJ=s.fuel==='grid'?thermal:thermal/P.boiler;
+ const saved=price*fuelMJ/1000;
+ const extra=nocook-s.conv;
+ const lostL=litres*s.gap/100/P.yldc, lost=lostL*s.etp;
+ const net=saved-lost, ceiling=net/extra;
+ const enzyme=P.china*extra;
+ return {price,fuelMJ,saved,extra,lostL,lost,net,ceiling,enzyme,left:saved-enzyme-lost,
+   pool:P.loc*1e6/litres*(saved-enzyme-lost)/1e6};
+}
+function bars(m){
+ const rows=[['What the enzyme can cost',m.ceiling,'own'],['Imported from China',P.china,'sh'],
+   ['A 50 m³ plant makes it for',8.85,'soft'],['A 10 m³ plant makes it for',15.38,'soft']];
+ const max=Math.max(16,...rows.map(r=>Math.abs(r[1])))*1.05;
+ return rows.map(r=>`<div class="bar"><span>${r[0]}</span><div><u style="width:${Math.max(0,r[1])/max*100}%;background:var(--${r[2]})"></u><b>${money(r[1],2)}</b></div></div>`).join('');
+}
+function flow(m){
+ const items=[['Fuel the plant stops buying',m.saved,'sh'],['Extra enzyme it must buy',-m.enzyme,'own'],
+   ['Ethanol it gives up',-m.lost,'own'],['Left for the buyer and the seller',m.left,m.left>=0?'sh':'own']];
+ const max=Math.max(45,...items.map(i=>Math.abs(i[1])))*1.05;
+ return items.map((it,i)=>{
+  const w=Math.abs(it[1])/max*50, neg=it[1]<0;
+  return `<div class="bar${i===3?' tot':''}"><span>${it[0]}</span><div class="div">`
+   +`<u class="l" style="width:${neg?w:0}%;background:var(--own)"></u>`
+   +`<u class="r" style="width:${neg?0:w}%;background:var(--${it[2]})"></u>`
+   +`<b>${money(it[1],0)}</b></div></div>`;}).join('');
+}
+function draw(){
+ const s=state(), m=model(s);
+ $('oRec').textContent=Math.round(s.rec*100)+'%';
+ $('oDiesel').textContent='\u20a6'+s.diesel.toLocaleString();
+ $('oEtp').textContent='$'+s.etp.toFixed(2);
+ $('oGap').textContent=s.gap.toFixed(1)+' points';
+ $('oConv').textContent=s.conv.toFixed(2)+' kg';
+  $('nCeil').textContent=money(m.ceiling,2);
+ $('nSaved').textContent=money(m.saved,0);
+ $('nPool').textContent=money(m.pool,1)+'m';
+ $('bars').innerHTML=bars(m);
+ $('flow').innerHTML=flow(m);
+ const a=m.ceiling>P.china, b=m.ceiling>8.85;
+ $('verdict').textContent= a
+  ? 'The buyer is ahead: there is '+money(m.ceiling-P.china,2)+' a kilo of room above the import price, and '+money(m.pool,1)+'m a year across the ethanol Nigeria makes today.'
+  : 'The buyer is behind. A Chinese supplier already lands at '+money(P.china,2)+' a kilo, which is '+money(P.china-m.ceiling,2)+' more than the saving can carry.';
+ $('verdict2').textContent= b
+  ? 'And a $24.7m plant here could supply at that price, if it could find buyers for 660 tonnes a year.'
+  : 'And no plant built here can supply at that price. The cheapest, at $24.7m of capital, needs $8.85 a kilo.';
+}
+document.querySelectorAll('.ctl input,.ctl select').forEach(e=>e.addEventListener('input',draw));
+$('reset').addEventListener('click',()=>{$('fuel').value='diesel';$('rec').value=0;$('diesel').value=1393;
+ $('etp').value=80;$('gap').value=0;$('conv').value=130;$('fx').value='1390.90';draw();});
+draw();
+</script><footer class="foot"><div><p><b>Chinwe Kalagbor-Gbeke</b>Energy Finance | Investment Research | Industrial Biotechnology</p><p><a href="/">All work</a><a href="https://www.linkedin.com/in/chinwe-gbeke-kalagbor">LinkedIn</a><a href="https://github.com/Mykaah">GitHub</a><a class="btn main" href="mailto:micahgbeke@gmail.com">micahgbeke@gmail.com</a></p></div></footer></body></html>
