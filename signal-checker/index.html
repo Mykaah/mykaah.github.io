@@ -88,6 +88,13 @@ th.w,td.w{text-align:left}@media(max-width:600px){.p-signal .hero .find{grid-tem
 .name{list-style:none;padding:0;margin:16px 0 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 26px}.name li{margin:0;border-top:3px solid var(--ops);padding-top:10px}.name li:nth-child(2){border-color:var(--sci)}.name li:nth-child(3){border-color:var(--fin)}.name b{display:block;font:600 27px/1.1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;margin-bottom:6px}.name p{margin:0;font-size:15px}.uy{margin-top:30px}@media(max-width:700px){.name{grid-template-columns:minmax(0,1fr)}}
 h3.aka{font:600 38px/1.1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;margin:0}.say{color:var(--soft);margin:0 0 12px}.pull{border-left:4px solid var(--ops);padding-left:16px;font-size:19px;line-height:1.45;margin:20px 0}
 ol li{margin:6px 0}
+.menu{display:flex;overflow:visible!important;padding:0!important;max-width:none!important}.top .menu a{color:var(--ink);font-weight:600;padding:11px 10px}
+@media(max-width:600px){.top .menu{width:100%;justify-content:space-between}.top .menu a{font-size:15px}}
+.intro{border-top:3px solid var(--ink);padding-top:22px;margin:8px 0 10px}.intro .big{font-size:clamp(21px,2.7vw,27px);line-height:1.4;max-width:none;margin-bottom:18px}.intro p{font-size:18px;max-width:46em}
+.art{margin:0;display:flex;flex-direction:column}.art figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:8px}@media(min-width:800px){.feat .art svg{flex:1;height:auto}}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--soft);margin:0 0 8px}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.row{border-top:1px solid var(--rule);padding:12px 0;gap:6px 18px;align-items:start}.row .did{grid-column:2;font-size:15px;font-weight:400;line-height:1.45}@media(max-width:600px){.row .did{grid-column:1}}
+@media(min-width:601px){.row>p:first-child{grid-row:1/3}}@media(max-width:799px){.intro{margin-top:32px}}
 </style></head><body><div class="p-signal"><nav class="top" aria-label="Pages"><a href="/">Home</a><i>/</i><span aria-current="page">Signal checker</span><b class="r"><a href="https://www.linkedin.com/in/chinwe-gbeke-kalagbor">LinkedIn</a><i>/</i><a href="https://github.com/Mykaah">GitHub</a></b></nav><header class="hero"><div><p class="kick">My own exercise. All data is made up</p><h1>Does the alarm you see come from the detector it names?</h1><p class="lead">A Python tool that compares the signals a Triconex safety system sends with what a Foxboro control system shows.</p><dl class="find"><div><dt>signals compared</dt><dd>230</dd></div><div><dt>mismatches found</dt><dd>22</dd></div><div><dt>could mislead an operator</dt><dd>16</dd></div></dl></div></header><main class="pg has"><div class="call g"><svg viewBox="0 0 24 24" aria-hidden="true" ><g fill="none" stroke="var(--ops)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 21V4h11l-2 4 2 4H6"/></g></svg><div><p>This tool is my own exercise. It was not used on any job, and all its data is made up.</p></div></div>
 <h2>The real work behind the idea</h2><p>In 2024 I supported an automation engineer checking signals like these on an LNG train. I did three things:</p>
 <ul class="nums"><li><b>400+</b>safety-to-control signals reviewed</li><li><b>70+</b>discrepancies tracked until they were resolved</li><li><b>150+</b>operator screen blocks configured</li></ul>
@@ -111,7 +118,7 @@ if(hi){const L=JSON.parse(hi.dataset.hi);let i=0,t;const next=()=>{i=(i+1)%L.len
  hi.addEventListener('click',()=>{next();run()});run()}
 const pages=all('[data-page]');
 if(pages.length){const go=()=>{const h=location.hash.slice(1),k=pages.some(p=>p.dataset.page===h)?h:'home';
- pages.forEach(p=>{p.hidden=p.dataset.page!==k;const f=p.querySelector('iframe');if(!p.hidden&&f&&!f.src)f.src=f.dataset.src});scrollTo(0,0)};
+ pages.forEach(p=>{p.hidden=p.dataset.page!==k;const f=p.querySelector('iframe');if(!p.hidden&&f&&!f.src)f.src=f.dataset.src});const at=k==='home'&&h&&h!=='home'&&document.getElementById(h);at?at.scrollIntoView():scrollTo(0,0)};
  addEventListener('hashchange',go);go()}
 }
 </script></body></html>
